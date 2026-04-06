@@ -23,7 +23,6 @@
 
 ### Smasher VS Code Extension 
 Taking security directly to the IDE with inline micro-scans and "Magic Fixes" via BYOK compute.
-![VS Code Extension](images/Screenshot%202026-04-06%20at%2013.23.46.png)
 
 ### AWS Infrastructure Setup: EC2 Instances
 ![AWS EC2 Instances](images/Screenshot%202026-04-06%20at%2013.24.41.png)

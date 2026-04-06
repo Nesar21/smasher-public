@@ -9,33 +9,36 @@
 ## 📸 1. Visual Walkthrough & Gallery
 *(Visualizing the End-to-End Application Flow)*
 
-### Application Dashboard & Upload Flow
-![Dashboard](images/Screenshot%202026-04-06%20at%2013.23.46.png)
-<br>
-![Upload Workflow](images/Screenshot%202026-04-06%20at%2013.24.41.png)
+### Web Application Landing Page
+![Web Application Landing Page](images/Screenshot%202026-04-06%20at%2013.25.53.png)
 
-### Real-Time AI Scanning & The "Freemium Gate"
-As code is scanned, vulnerabilities are triaged dynamically. Free users hit the "Gate", seeing only the most critical vulnerabilities while the rest are masked.
-![Scan Progress](images/Screenshot%202026-04-06%20at%2013.25.02.png)
-<br>
-![Vulnerability Report](images/Screenshot%202026-04-06%20at%2013.25.30.png)
-<br>
-![Masked Gate](images/Screenshot%202026-04-06%20at%2013.25.44.png)
+### User Dashboard
+![User Dashboard](images/Screenshot%202026-04-06%20at%2014.00.39.png)
 
-### Bring Your Own Key (BYOK) AI Engine
-The true power of Smasher V4 is the zero-knowledge BYOK system. Users configure their own LLM providers (OpenAI, Anthropic, Google) securely to power AI fixes.
-![BYOK Modal](images/Screenshot%202026-04-06%20at%2013.25.53.png)
-<br>
-![AI Fix Generation](images/Screenshot%202026-04-06%20at%2013.27.57.png)
+### Vulnerability Scan Details
+![Vulnerability Scan Details](images/Screenshot%202026-04-06%20at%2014.00.54.png)
+
+### GitHub OAuth Integration
+![GitHub OAuth Integration](images/Screenshot%202026-04-06%20at%2013.30.32.png)
 
 ### Smasher VS Code Extension 
 Taking security directly to the IDE with inline micro-scans and "Magic Fixes" via BYOK compute.
-![VS Code Extension](images/Screenshot%202026-04-06%20at%2013.30.32.png)
+![VS Code Extension](images/Screenshot%202026-04-06%20at%2013.23.46.png)
 
-### AWS Infrastructure Setup
-![AWS EC2](images/Screenshot%202026-04-06%20at%2014.00.39.png)
-<br>
-![AWS Amplify](images/Screenshot%202026-04-06%20at%2014.00.54.png)
+### AWS Infrastructure Setup: EC2 Instances
+![AWS EC2 Instances](images/Screenshot%202026-04-06%20at%2013.24.41.png)
+
+### AWS Infrastructure Setup: EC2 Instance Details
+![AWS EC2 Instance Details](images/Screenshot%202026-04-06%20at%2013.25.02.png)
+
+### AWS EC2 Security Groups (Network Hardening)
+![AWS EC2 Security Groups](images/Screenshot%202026-04-06%20at%2013.25.30.png)
+
+### AWS Amplify Deployment (Frontend Setup)
+![AWS Amplify Deployment](images/Screenshot%202026-04-06%20at%2013.25.44.png)
+
+### Supabase Authentication Setup
+![Supabase Authentication Setup](images/Screenshot%202026-04-06%20at%2013.27.57.png)
 
 ---
 
